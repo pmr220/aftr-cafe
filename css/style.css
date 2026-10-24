@@ -579,4 +579,5 @@ a{color:inherit;text-decoration:none}.page{min-height:100vh}.container{width:min
 .request-confirmation p{font-size:15px;margin:10px 0}
 form[aria-busy="true"] button[type="submit"]{opacity:.65;cursor:wait}
 
-.footer-credit{margin-top:8px;margin-bottom:0;font:400 10px/1.5 var(--sans);letter-spacing:.02em;color:#aaa092;text-transform:none}
+.footer-credit{margin-top:8px;margin-bottom:0;font:700 11px/1.8 var(--sans);letter-spacing:0;color:#aaa092;text-transform:none}
+.footer-credit a{font:inherit;color:inherit;text-decoration:underline;text-underline-offset:2px}
